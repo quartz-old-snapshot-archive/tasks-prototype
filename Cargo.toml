@@ -1,0 +1,18 @@
+[package]
+name = "quartz-tasks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+quartz-ui = {path="../../runtime/ui"}
+quartz = { path = "../../runtime/libquartz", features = ["terminal-poll"] }
+
+[[bin]]
+name = "tasks"
+path = "src/main.rs"
+test = false
+bench = false
+
+[lints]
+workspace = true
